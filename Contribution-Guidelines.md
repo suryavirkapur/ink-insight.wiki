@@ -1,5 +1,5 @@
 
-# Contribution Guidelines for Ink & Insight
+
 
 We welcome contributions to the Ink & Insight project! Please follow these guidelines to contribute effectively:
 
